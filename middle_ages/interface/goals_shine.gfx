@@ -1,7 +1,7 @@
 spriteTypes = {	##Icon For: 
 	##Icon Shine For: 
 	spriteType = { 
-		name = "GFX_focus_STTH_shine"
+		name = "GFX_focus_STTH"
 		texturefile = "gfx/interface/goals/focus_STTH.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -30,5 +30,6 @@ spriteTypes = {	##Icon For:
 		}
 		legacy_lazy_load = no
 	}
+
 
 }
