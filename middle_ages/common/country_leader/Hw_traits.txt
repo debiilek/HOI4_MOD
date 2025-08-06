@@ -1,0 +1,9 @@
+leader_traits =
+{
+	CZK_leader_trait = 
+	{
+		random = no
+		stability_factor = 0.1
+		political_power_factor = 0.05
+	} 
+}

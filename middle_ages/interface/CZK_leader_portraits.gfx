@@ -1,0 +1,8 @@
+spriteTypes = 
+{
+    spriteType = 
+    {
+        name = "GFX_portrait_CZK_character"
+        texturefile = "gfx/leaders/CZK/portrait_CZK_vaclav_iv.dds"
+    }
+}

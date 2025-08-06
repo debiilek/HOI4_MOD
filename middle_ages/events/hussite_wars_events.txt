@@ -1,0 +1,57 @@
+add_namespace = hussite_wars
+
+country_event = 
+{
+	id = 1
+	title = Hus_burns.1.t
+	desc = Hus_burns.1.d
+	picture = GFX_report_event_001
+	trigger = 
+	{
+		is_ai = no
+	}
+	mean_time_to_happen = 
+	{
+		days = 1
+	}
+	fire_only_once = yes
+	
+	option = 
+	{
+		name = Hus_burns.1.a
+		if = 
+		{
+			limit = 
+			{
+				has_country_leader = CZK_Leader_NA
+				has_country_leader_ideology = centrism
+			}
+			add_manpower = -1
+			add_stability = -0.3
+			add_political_power = -50
+			add_popularity = 
+			{
+				ideology = communism
+				popularity = 0.2
+			}
+		}
+		every_other_country = 
+		{
+			limit = 
+			{
+				is_at_peace_exiled_countries_excluded = yes
+			}
+    		add_opinion_modifier = 
+    		{
+        	target = root
+			modifier = tripartite_pact_opinion
+    		}
+		}
+	}
+	option = 
+	{
+		name = Hus_burns.1.b
+		add_manpower = -1
+	}
+}
+

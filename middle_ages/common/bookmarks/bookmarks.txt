@@ -1,0 +1,52 @@
+bookmarks = 
+{
+    bookmark = 
+    {
+        name = "Hussite Wars"
+        desc = "Hussite_Wars_desc"
+        date = 1936.1.1
+        picture = GFX_select_date_1936
+        effect = 
+        {
+            randomize_weather = 12345
+        }
+        default = yes
+        default_country = CZK 
+    
+    FRA = 
+    {
+        history = "nesnasim" 
+        ideology = democratic
+    }
+    ENG = 
+    {
+        history = "cerny"
+        ideology = democratic
+    }
+    ITA = 
+    {
+        history = "lidi"
+        ideology = fascism
+    }
+    GER = 
+    {
+        history = "co"
+        ideology = fascism
+    }
+    SPA = 
+    {
+        history = "smrdi"
+        ideology = democratic
+    }
+    CZK = 
+    {
+        history = "In 1419 a tragic event occurred in Prague, marking the beginning of the Hussite Wars. The city was engulfed in chaos as a crowd of radical Hussites, led by Jan Želivský, stormed the New Town Hall, demanding the release of their imprisoned comrades. The situation escalated when a group of Catholic nobles attempted to quell the unrest, leading to a violent confrontation that resulted in the death of several Hussites. This event ignited a series of conflicts between the Hussites and Catholic forces, ultimately leading to a full-scale war that would last for over two decades."
+        ideology = neutrality
+    }
+    NIG = 
+    {
+        history = "negri"
+        ideology = democratic
+    }
+    }
+}

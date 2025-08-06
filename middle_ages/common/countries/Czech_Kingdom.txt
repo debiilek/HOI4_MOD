@@ -1,0 +1,4 @@
+graphical_culture = commonwealth_gfx
+graphical_culture_2d = commonwealth_gfx_2d 
+
+color = { 77 0 0 }

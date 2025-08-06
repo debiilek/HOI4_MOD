@@ -1,0 +1,10 @@
+spriteTypes = 
+{
+    spriteType = 
+	{
+        name = "GFX_focus_STTH"
+        textureFile = "gfx/interface/goals/focus_STTH.dds"
+        loadType = "texture"
+        generate_mip_maps = yes
+    }
+}

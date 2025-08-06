@@ -1,0 +1,8 @@
+CZK = "countries/Czech_Kingdom.txt"
+GER = "countries/Germany.txt"
+ITA = "countries/Italy.txt"
+SPA = "countries/Spain.txt"
+NIG = "countries/Nigeria.txt"
+ENG = "countries/United Kingdom.txt"
+FRA = "countries/France.txt"
+

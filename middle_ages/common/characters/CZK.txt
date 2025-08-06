@@ -1,0 +1,38 @@
+characters = 
+{
+    CZK_Leader_NA = 
+    {
+        name = CZK_Leader_NA
+        portraits = 
+        {
+            civilian = 
+            {
+                large = GFX_portrait_CZK_character
+            }
+        }
+        country_leader = 
+        {
+            ideology = centrism
+            traits = 
+            {
+
+            }
+        }
+    }
+    	UKR_kost_levytsky = {
+		name = UKR_kost_levytsky
+		portraits = 
+        {
+			civilian = 
+            {
+				large = GFX_portrait_Kost_Levytsky
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1953.3.1"
+			id = -1
+			traits = { }
+		}
+	}
+}

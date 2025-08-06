@@ -1,0 +1,16 @@
+ideas = 
+{
+	country = 
+	{
+		CZK_Idea = 
+		{
+			picture = generic_pp_unity_bonus
+
+			modifier = 
+			{
+				political_power_gain = 5
+				
+			}
+		}	
+	}
+}
